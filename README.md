@@ -43,6 +43,3 @@ The project uses the Olist Brazilian E-Commerce Public Dataset for data explorat
 4. Implement machine learning algorithms.
 5. Evaluate and interpret model performance.
 
-Further experiments, explanations, and modifications will be documented as my own contributions.
-
-**Original repository:** https://github.com/Vaidik-Parsai/ml2026-repo
